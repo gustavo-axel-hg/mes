@@ -13,7 +13,6 @@ import { Gallery } from './components/Gallery.jsx'
 import { Hero } from './components/Hero.jsx'
 import { LetterModal } from './components/LetterModal.jsx'
 import { MusicPlayer } from './components/MusicPlayer.jsx'
-import { Navbar } from './components/Navbar.jsx'
 import { Reasons } from './components/Reasons.jsx'
 import { Ending } from './components/Ending.jsx'
 import { letters } from './data/letters.js'
@@ -22,16 +21,6 @@ import { reasons } from './data/reasons.js'
 import './App.css'
 
 const relationshipStart = new Date(2026, 5, 15, 11, 40, 0)
-
-const chapters = [
-  { id: 'letter', label: 'Carta' },
-  { id: 'gallery', label: 'Galería' },
-  { id: 'distance', label: 'Mapa' },
-  { id: 'counter', label: 'Contador' },
-  { id: 'letters', label: 'Cartas' },
-  { id: 'reasons', label: 'Razones' },
-  { id: 'ending', label: 'Final' },
-]
 
 function App() {
   const [started, setStarted] = useState(false)
@@ -111,12 +100,6 @@ function App() {
           gravity={0.16}
         />
       ) : null}
-
-      <Navbar
-        chapters={chapters}
-        onNavigate={jumpTo}
-        musicPlaying={musicPlaying}
-      />
 
       <AnimatePresence>
         {!started ? (

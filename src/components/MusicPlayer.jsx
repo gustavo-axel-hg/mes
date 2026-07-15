@@ -36,7 +36,7 @@ function MusicPlayer({ isPlaying, onToggle, title }) {
       </button>
       <audio
         ref={audioRef}
-        src="/Juanes.mp3"
+        src="/juanes.mp3"
         preload="auto"
         loop
       />

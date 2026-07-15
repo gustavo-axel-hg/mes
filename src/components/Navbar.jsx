@@ -4,7 +4,7 @@ function Navbar({ chapters, onNavigate, musicPlaying }) {
       <div className="navbar__brand">
         <span>✦</span>
         <div>
-          <strong>Nuestro primer mes</strong>
+          
           <p>{musicPlaying ? 'La historia está sonando' : 'Historia en silencio'}</p>
         </div>
       </div>
