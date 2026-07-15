@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@400;500;600;700&display=swap');
+
+:root {
+  --text: #655566;
+  --text-h: #4a4a4a;
+  --bg: #fff7f8;
+  --border: rgba(231, 84, 128, 0.14);
+  --code-bg: rgba(250, 218, 221, 0.56);
+  --accent: #e75480;
+  --accent-bg: rgba(231, 84, 128, 0.1);
+  --accent-border: rgba(231, 84, 128, 0.45);
+  --social-bg: rgba(255, 255, 255, 0.6);
+  --shadow:
+    rgba(231, 84, 128, 0.12) 0 20px 40px -18px, rgba(231, 84, 128, 0.08) 0 8px 18px -12px;
+  --sans: 'Poppins', 'Segoe UI', sans-serif;
+  --heading: 'Playfair Display', Georgia, serif;
+  --mono: ui-monospace, Consolas, monospace;
+
+  font: 18px/1.6 var(--sans);
+  letter-spacing: 0.18px;
+  color-scheme: light;
+  color: var(--text);
+  background:
+    radial-gradient(circle at top left, rgba(255, 143, 163, 0.22), transparent 30%),
+    radial-gradient(circle at bottom right, rgba(231, 84, 128, 0.12), transparent 35%),
+    var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: transparent;
+}
+
+button,
+a {
+  font: inherit;
+}
+
+button:focus-visible,
+a:focus-visible {
+  outline: 2px solid rgba(231, 84, 128, 0.55);
+  outline-offset: 3px;
+}
+
+img {
+  max-width: 100%;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+  font-family: var(--heading);
+  font-weight: 600;
+  color: var(--text-h);
+}
+
+p {
+  margin: 0;
+}
